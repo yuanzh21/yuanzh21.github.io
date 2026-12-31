@@ -234,6 +234,7 @@ div#footer {
   text-align: justify;
 }
 
+#ai-ml-conferences td:nth-child(2),
 #conferences td:nth-child(2) {
   text-align: justify;
 }
